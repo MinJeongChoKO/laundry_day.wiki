@@ -1,3 +1,10 @@
+4/12~13
+[일지]
+1. 런드리데이 엑스코드 설치
+2. git hub 연동
+3. firebase 연동
+
+[메모]
 1. git
 1)git 간단한 설명
 https://rogerdudler.github.io/git-guide/index.ko.html
